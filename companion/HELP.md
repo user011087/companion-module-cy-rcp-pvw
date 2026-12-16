@@ -1,3 +1,3 @@
-## Your module
+## cy-rcp-pvw
 
-Write some help for your users here!
+module to get the preview state from a cyanview RCP

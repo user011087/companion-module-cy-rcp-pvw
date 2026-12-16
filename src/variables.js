@@ -1,7 +1,15 @@
 module.exports = function (self) {
-	self.setVariableDefinitions({
-		variable1: { name: 'My first variable' },
-		variable2: { name: 'My second variable' },
-		variable3: { name: 'Another variable' },
-	})
+	const definitions = {
+		'cy-rcp-pvw': {
+			name: 'CY RCP Preview',
+		},
+	}
+
+	for (const camera of self.cameras.values()) {
+		definitions[`cy-rcp-camera-${camera.number}`] = {
+			name: `Camera ${camera.number} Selected`,
+		}
+	}
+
+	self.setVariableDefinitions(definitions)
 }

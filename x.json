@@ -1,0 +1,1008 @@
+[
+    {
+        "build": false,
+        "key": "16t4ret_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "16t4ret"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "16t4ret_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "16t4ret"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "16t4ret_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "16t4ret"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "16t4ret",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-76-115",
+            "ip": "",
+            "link": "others_8",
+            "name": "",
+            "used": ""
+        },
+        "version": 2
+    },
+    {
+        "build": false,
+        "key": "17oflge_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "17oflge"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "17oflge_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "17oflge"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "17oflge_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "17oflge"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "17oflge",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-76-114",
+            "ip": "",
+            "link": "others_8",
+            "name": "",
+            "used": ""
+        },
+        "version": 2
+    },
+    {
+        "build": false,
+        "key": "12mtkig_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "12mtkig"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "12mtkig_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "12mtkig"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "12mtkig_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "12mtkig"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "12mtkig",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-76-113",
+            "ip": "",
+            "link": "others_8",
+            "name": "",
+            "used": ""
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "144tfnf",
+        "module": "CyElement.WanIp",
+        "parents": [],
+        "properties": {
+            "dhcp": "yes",
+            "dns": "",
+            "dns2": "",
+            "filename": "70-wan-685686907B94.conf",
+            "gateway": "",
+            "interface": "LAN1",
+            "ip": "",
+            "mask": "",
+            "where": "etc"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "18xs4fs",
+        "module": "CyElement.LanIp",
+        "parents": [],
+        "properties": {
+            "filename": "70-lan-8D5609FC28CB.conf",
+            "interface": "LAN1",
+            "ip": "10.122.111.12",
+            "mask": "24",
+            "where": "etc"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1y4i8ch",
+        "module": "CyElement.CamCtrl",
+        "parents": [
+            "1p6rvw0",
+            "1x0t3oe"
+        ],
+        "properties": {
+            "auto_camera": "0",
+            "cr": "1",
+            "lf": "1",
+            "raw_hexa": "",
+            "raw_text": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1p6rvw0",
+        "module": "CyElement.Empty",
+        "parents": [],
+        "properties": {
+            "content": "empty",
+            "mark_delete": "",
+            "remote": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "ocrd6n",
+        "module": "CyElement.SessionLink",
+        "parents": [
+            "1x0t3oe",
+            "1xfzmh5"
+        ],
+        "properties": {},
+        "version": 2
+    },
+    {
+        "build": false,
+        "key": "1x0t3oe_l",
+        "module": "CyElement.Lens",
+        "parents": [
+            "1x0t3oe"
+        ],
+        "properties": {
+            "model": "",
+            "params": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "1x0t3oe_p",
+        "module": "CyElement.Ptz",
+        "parents": [
+            "1x0t3oe"
+        ],
+        "properties": {
+            "model": "",
+            "params": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1x0t3oe",
+        "module": "CyElement.Camera",
+        "parents": [],
+        "properties": {
+            "description": "",
+            "disable_lens": "0",
+            "enabled": "1",
+            "format": "",
+            "mark_delete": "",
+            "model": "PostOnly",
+            "name": "CAM 01",
+            "number": "1",
+            "prefix": "cy-rcp-48-47/1x0t3oe/camhead",
+            "remote": "",
+            "tags": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "16ui4bw",
+        "module": "CyElement.IpRoute",
+        "parents": [],
+        "properties": {
+            "delayed_build": "1",
+            "destination": "10.0.0.0",
+            "filename": "70-route-B8E41A6F22CF.conf",
+            "gateway": "10.122.111.254",
+            "interface": "LAN1",
+            "mask": "8",
+            "where": "run"
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "1h0hl54",
+        "module": "CyElement.LocalIp",
+        "parents": [],
+        "properties": {
+            "interface": "LAN1",
+            "ip": "10.192.48.47",
+            "mask": "16",
+            "mode": "static"
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "68s1r3",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "7a288l"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "tally_green",
+            "position": "tally_green",
+            "topic": "cy-rcp-48-47/7a288l/monitor/status/volatile/gpi/tally_green"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "t4afnx",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "7a288l"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "tally_red",
+            "position": "tally_red",
+            "topic": "cy-rcp-48-47/7a288l/monitor/status/volatile/gpi/tally_red"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1xfzmh5",
+        "module": "CyElement.Session",
+        "parents": [],
+        "properties": {
+            "active": "1",
+            "name": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "g7sl2z",
+        "module": "CyElement.CloudConnect",
+        "parents": [],
+        "properties": {
+            "active": "1",
+            "direction": "both",
+            "export_ips": "",
+            "gui_export": "1",
+            "ip": "remi.cyanview.com",
+            "location": "AUTO",
+            "port": "7887",
+            "tags": "2Z345V2LN"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "gdtc14",
+        "module": "CyElement.RcpLink",
+        "parents": [
+            "1or2c4q",
+            "7a288l"
+        ],
+        "properties": {},
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "1or2c4q"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": "cy-rcp-48-47/RCP-48-47/net_gpio/status/volatile/gpi/next"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "1or2c4q"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": "cy-rcp-48-47/RCP-48-47/net_gpio/status/volatile/gpi/prev"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "1or2c4q"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": "cy-rcp-48-47/RCP-48-47/net_gpio/status/volatile/gpi/preview"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-48-47",
+            "ip": "10.192.49.47",
+            "link": "ours",
+            "name": "",
+            "used": "1"
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "ka8m56",
+        "module": "CyElement.Tsl",
+        "parents": [],
+        "properties": {
+            "active": "1",
+            "names": "0",
+            "port": "8901",
+            "transport": "tcp",
+            "version": "5.0"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "7a288l",
+        "module": "CyElement.Monitor",
+        "parents": [],
+        "properties": {
+            "description": "",
+            "gpo_type": "pulse",
+            "name": "RCP",
+            "prefix": "cy-rcp-48-47/7a288l/monitor",
+            "tally_color": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1t8vr96",
+        "module": "CyElement.Global",
+        "parents": [],
+        "properties": {
+            "advanced": "0",
+            "auto_network_bridge": "0",
+            "format": "hd1080i50",
+            "machine": "cy-rcp",
+            "pretty_hostname": ""
+        },
+        "version": 1
+    }
+]
+info element: [
+    {
+        "build": false,
+        "key": "16t4ret_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "16t4ret"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "16t4ret_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "16t4ret"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "16t4ret_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "16t4ret"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "16t4ret",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-76-115",
+            "ip": "",
+            "link": "others_8",
+            "name": "",
+            "used": ""
+        },
+        "version": 2
+    },
+    {
+        "build": false,
+        "key": "17oflge_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "17oflge"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "17oflge_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "17oflge"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "17oflge_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "17oflge"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "17oflge",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-76-114",
+            "ip": "",
+            "link": "others_8",
+            "name": "",
+            "used": ""
+        },
+        "version": 2
+    },
+    {
+        "build": false,
+        "key": "12mtkig_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "12mtkig"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "12mtkig_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "12mtkig"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "12mtkig_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "12mtkig"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "12mtkig",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-76-113",
+            "ip": "",
+            "link": "others_8",
+            "name": "",
+            "used": ""
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "144tfnf",
+        "module": "CyElement.WanIp",
+        "parents": [],
+        "properties": {
+            "dhcp": "yes",
+            "dns": "",
+            "dns2": "",
+            "filename": "70-wan-685686907B94.conf",
+            "gateway": "",
+            "interface": "LAN1",
+            "ip": "",
+            "mask": "",
+            "where": "etc"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "18xs4fs",
+        "module": "CyElement.LanIp",
+        "parents": [],
+        "properties": {
+            "filename": "70-lan-8D5609FC28CB.conf",
+            "interface": "LAN1",
+            "ip": "10.122.111.12",
+            "mask": "24",
+            "where": "etc"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1y4i8ch",
+        "module": "CyElement.CamCtrl",
+        "parents": [
+            "1p6rvw0",
+            "1x0t3oe"
+        ],
+        "properties": {
+            "auto_camera": "0",
+            "cr": "1",
+            "lf": "1",
+            "raw_hexa": "",
+            "raw_text": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1p6rvw0",
+        "module": "CyElement.Empty",
+        "parents": [],
+        "properties": {
+            "content": "empty",
+            "mark_delete": "",
+            "remote": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "ocrd6n",
+        "module": "CyElement.SessionLink",
+        "parents": [
+            "1x0t3oe",
+            "1xfzmh5"
+        ],
+        "properties": {},
+        "version": 2
+    },
+    {
+        "build": false,
+        "key": "1x0t3oe_l",
+        "module": "CyElement.Lens",
+        "parents": [
+            "1x0t3oe"
+        ],
+        "properties": {
+            "model": "",
+            "params": ""
+        },
+        "version": 1
+    },
+    {
+        "build": false,
+        "key": "1x0t3oe_p",
+        "module": "CyElement.Ptz",
+        "parents": [
+            "1x0t3oe"
+        ],
+        "properties": {
+            "model": "",
+            "params": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1x0t3oe",
+        "module": "CyElement.Camera",
+        "parents": [],
+        "properties": {
+            "description": "",
+            "disable_lens": "0",
+            "enabled": "1",
+            "format": "",
+            "mark_delete": "",
+            "model": "PostOnly",
+            "name": "CAM 01",
+            "number": "1",
+            "prefix": "cy-rcp-48-47/1x0t3oe/camhead",
+            "remote": "",
+            "tags": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "16ui4bw",
+        "module": "CyElement.IpRoute",
+        "parents": [],
+        "properties": {
+            "delayed_build": "1",
+            "destination": "10.0.0.0",
+            "filename": "70-route-B8E41A6F22CF.conf",
+            "gateway": "10.122.111.254",
+            "interface": "LAN1",
+            "mask": "8",
+            "where": "run"
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "1h0hl54",
+        "module": "CyElement.LocalIp",
+        "parents": [],
+        "properties": {
+            "interface": "LAN1",
+            "ip": "10.192.48.47",
+            "mask": "16",
+            "mode": "static"
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "68s1r3",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "7a288l"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "tally_green",
+            "position": "tally_green",
+            "topic": "cy-rcp-48-47/7a288l/monitor/status/volatile/gpi/tally_green"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "t4afnx",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "7a288l"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "tally_red",
+            "position": "tally_red",
+            "topic": "cy-rcp-48-47/7a288l/monitor/status/volatile/gpi/tally_red"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1xfzmh5",
+        "module": "CyElement.Session",
+        "parents": [],
+        "properties": {
+            "active": "1",
+            "name": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "g7sl2z",
+        "module": "CyElement.CloudConnect",
+        "parents": [],
+        "properties": {
+            "active": "1",
+            "direction": "both",
+            "export_ips": "",
+            "gui_export": "1",
+            "ip": "remi.cyanview.com",
+            "location": "AUTO",
+            "port": "7887",
+            "tags": "2Z345V2LN"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "gdtc14",
+        "module": "CyElement.RcpLink",
+        "parents": [
+            "1or2c4q",
+            "7a288l"
+        ],
+        "properties": {},
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q_next",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "1or2c4q"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "next",
+            "position": "next",
+            "topic": "cy-rcp-48-47/RCP-48-47/net_gpio/status/volatile/gpi/next"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q_prev",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "1or2c4q"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "prev",
+            "position": "prev",
+            "topic": "cy-rcp-48-47/RCP-48-47/net_gpio/status/volatile/gpi/prev"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q_preview",
+        "module": "CyElement.NetGpio.GPI",
+        "parents": [
+            "1or2c4q"
+        ],
+        "properties": {
+            "available": "1",
+            "name": "preview",
+            "position": "preview",
+            "topic": "cy-rcp-48-47/RCP-48-47/net_gpio/status/volatile/gpi/preview"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1or2c4q",
+        "module": "CyElement.Rcp",
+        "parents": [],
+        "properties": {
+            "camera_list": "",
+            "conflict": "",
+            "huid": "RCP-48-47",
+            "ip": "10.192.49.47",
+            "link": "ours",
+            "name": "",
+            "used": "1"
+        },
+        "version": 2
+    },
+    {
+        "build": true,
+        "key": "ka8m56",
+        "module": "CyElement.Tsl",
+        "parents": [],
+        "properties": {
+            "active": "1",
+            "names": "0",
+            "port": "8901",
+            "transport": "tcp",
+            "version": "5.0"
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "7a288l",
+        "module": "CyElement.Monitor",
+        "parents": [],
+        "properties": {
+            "description": "",
+            "gpo_type": "pulse",
+            "name": "RCP",
+            "prefix": "cy-rcp-48-47/7a288l/monitor",
+            "tally_color": ""
+        },
+        "version": 1
+    },
+    {
+        "build": true,
+        "key": "1t8vr96",
+        "module": "CyElement.Global",
+        "parents": [],
+        "properties": {
+            "advanced": "0",
+            "auto_network_bridge": "0",
+            "format": "hd1080i50",
+            "machine": "cy-rcp",
+            "pretty_hostname": ""
+        },
+        "version": 1
+    }
+]
